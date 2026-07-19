@@ -1,0 +1,6 @@
+{
+  "name": "Harshit Suthar Portfolio",
+  "description": "Interactive and animated personal portfolio of Harshit N. Suthar, Full-Stack Web Developer and Trader, featuring projects, an interactive trading simulator, skill visualizer, and custom motion animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
